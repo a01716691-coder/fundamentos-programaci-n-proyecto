@@ -19,6 +19,46 @@
         "frijoles": {
             "calorias": 138.2,
             "proteina": 8.0
+        },
+        "atun": {
+            "calorias": 116,
+            "proteina": 25.5
+        },
+        "salmon": {
+            "calorias": 194,
+            "proteina": 23.8
+        },
+        "pechuga de pavo": {
+            "calorias": 141,
+            "proteina": 30
+        },
+        "clara de huevo": {
+            "calorias": 52,
+            "proteina": 10.9
+        },
+        "avena": {
+            "calorias": 379,
+            "proteina": 13.2
+        },
+        "platano": {
+            "calorias": 89,
+            "proteina": 1.1
+        },
+        "brocoli": {
+            "calorias": 35,
+            "proteina": 2.4
+        },
+        "almendras": {
+            "calorias": 579,
+            "proteina": 21.2
+        },
+        "yogur griego": {
+            "calorias": 59,
+            "proteina": 10.2
+        },
+        "lentejas": {
+            "calorias": 116,
+            "proteina": 9.0
         }
     }
 }
