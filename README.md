@@ -7,3 +7,5 @@ Es por eso que mi idea para este proyecto es crear un programa que te ayude a po
 Incluso si lo utilizara alguien que ya tiene una dieta base, podría apoyarse de este programa por si quiere hacer una comida fuera de su dieta pero no sabe los macronutrientes de la misma, o por si no está seguro de en qué momento debería aumentar o reducir sus calorías.
 
 el pseudocodigo esta subido como archivo
+
+Mi código no necesita descargas externas únicamente el código y los archivos adjuntados en el repositorio.
